@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maildojo | Master the Art of Interactive Email</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            400: '#2dd4bf', // Teal Accent
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            900: '#134e4a',
+                        },
+                        primary: {
+                            50: '#eef2ff',
+                            500: '#4f46e5', // Indigo Main
+                            600: '#4338ca',
+                            900: '#312e81',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #e0e7ff 0%, #ffffff 40%);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #4338ca 0%, #0d9488 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .dojo-pattern {
+            background-image: radial-gradient(#4f46e5 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 antialiased bg-white">
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-primary-600 rounded-lg flex items-center justify-center text-white font-bold text-lg transform rotate-3">M</div>
+                    <span class="font-heading font-bold text-2xl tracking-tight text-slate-900">maildojo</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+                    <a href="#" class="hover:text-primary-600 transition">Features</a>
+                    <a href="#" class="hover:text-primary-600 transition">Solutions</a>
+                    <a href="#" class="hover:text-primary-600 transition">Academy</a>
+                    <a href="#" class="hover:text-primary-600 transition">Pricing</a>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#" class="text-slate-600 font-semibold hover:text-primary-600">Login</a>
+                    <a href="#" class="bg-primary-600 hover:bg-primary-900 text-white px-6 py-2.5 rounded-full font-semibold transition shadow-lg shadow-primary-500/30">
+                        Enter the Dojo
+                    </a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-slate-600 text-2xl"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 lg:pt-40 lg:pb-28 hero-gradient overflow-hidden relative">
+        <div class="absolute inset-0 dojo-pattern opacity-30 pointer-events-none"></div>
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-primary-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse-slow"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 bg-brand-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse-slow"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-50 border border-primary-100 text-primary-600 text-xs font-bold uppercase tracking-wider mb-6">
+                        <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+                        Become an Email Black Belt
+                    </div>
+                    <h1 class="font-heading text-5xl lg:text-7xl font-bold leading-tight mb-6 tracking-tight">
+                        Stop sending emails. <br>
+                        <span class="text-gradient">Start creating experiences.</span>
+                    </h1>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Maildojo is the AI-powered platform that turns static emails into interactive apps. Book meetings, collect data, and close deals—right inside the inbox.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#" class="bg-primary-600 hover:bg-primary-900 text-white px-8 py-4 rounded-xl font-bold text-lg transition transform hover:-translate-y-1 shadow-xl shadow-primary-500/30 flex items-center justify-center gap-2">
+                            Start Training Free <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="#" class="bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 px-8 py-4 rounded-xl font-bold text-lg transition flex items-center justify-center gap-2">
+                            <i class="fas fa-play text-primary-600"></i> See the Sensei AI
+                        </a>
+                    </div>
+                    <p class="mt-4 text-sm text-slate-400">No coding required • Interactive AMP Technology</p>
+                </div>
+
+                <div class="relative lg:h-[500px] flex items-center justify-center animate-float">
+                    <div class="absolute top-10 right-10 w-3/4 h-full bg-slate-100 rounded-2xl border border-slate-200 transform rotate-6 opacity-60 z-0"></div>
+                    
+                    <div class="relative w-full max-w-md bg-white rounded-2xl shadow-2xl border border-slate-100 overflow-hidden z-10">
+                        <div class="bg-slate-50 border-b border-slate-100 p-4 flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-xs text-slate-500 font-bold">MD</div>
+                            <div>
+                                <div class="text-xs font-bold text-slate-800">Maildojo Team</div>
+                                <div class="text-[10px] text-slate-400">To: You</div>
+                            </div>
+                            <div class="ml-auto text-xs bg-brand-100 text-brand-700 px-2 py-0.5 rounded font-mono">⚡ AMP Active</div>
+                        </div>
+                        
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800 mb-2">Claim Your Spot</h3>
+                            <p class="text-sm text-slate-500 mb-6">Which session fits your schedule? Click to confirm instantly.</p>
+                            
+                            <div class="space-y-3">
+                                <div class="grid grid-cols-2 gap-2">
+                                    <button class="bg-white hover:bg-slate-50 py-3 rounded-lg text-sm border border-slate-200 text-slate-600 transition">
+                                        Tuesday, 10am
+                                    </button>
+                                    <button class="bg-primary-50 py-3 rounded-lg text-sm border border-primary-200 text-primary-700 font-bold ring-1 ring-primary-500 relative">
+                                        Wednesday, 2pm
+                                        <span class="absolute -top-2 -right-2 bg-brand-500 text-white text-[10px] px-1.5 py-0.5 rounded-full">Best</span>
+                                    </button>
+                                </div>
+                                <input type="email" value="user@company.com" class="w-full px-4 py-2 border border-slate-200 rounded-lg text-sm bg-slate-50 text-slate-400 cursor-not-allowed">
+                                <button class="w-full bg-primary-600 text-white py-3 rounded-lg font-semibold text-sm hover:bg-primary-900 transition mt-2 shadow-lg shadow-primary-500/20">
+                                    Book Instantly
+                                </button>
+                            </div>
+                            
+                            <div class="mt-4 flex items-center gap-2 text-xs text-slate-400 justify-center">
+                                <i class="fas fa-lock"></i> Secure form via Maildojo
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl border border-slate-100 flex items-center gap-3 animate-pulse-slow">
+                        <div class="bg-brand-100 p-2 rounded-full text-brand-600">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-bold">Feedback Collected</p>
+                            <p class="text-xl font-bold text-slate-900">3x Faster</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 border-y border-slate-100 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm font-semibold text-slate-400 uppercase tracking-widest mb-8">Masters of efficiency use Maildojo</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <h3 class="text-xl md:text-2xl font-bold text-slate-600 flex items-center gap-2"><i class="fab fa-stripe"></i> Stripe</h3>
+                <h3 class="text-xl md:text-2xl font-bold text-slate-600 flex items-center gap-2"><i class="fab fa-airbnb"></i> Airbnb</h3>
+                <h3 class="text-xl md:text-2xl font-bold text-slate-600 flex items-center gap-2"><i class="fab fa-spotify"></i> Spotify</h3>
+                <h3 class="text-xl md:text-2xl font-bold text-slate-600 flex items-center gap-2"><i class="fab fa-dropbox"></i> Dropbox</h3>
+                <h3 class="text-xl md:text-2xl font-bold text-slate-600 flex items-center gap-2"><i class="fab fa-hubspot"></i> HubSpot</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-slate-900 mb-4">The Way of the Modern Marketer</h2>
+                <p class="text-lg text-slate-600">Old emails are static billboards. Maildojo transforms them into powerful, interactive tools using the latest AMP technology.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group p-8 rounded-3xl bg-white border border-slate-100 hover:border-primary-200 shadow-lg hover:shadow-2xl hover:shadow-primary-500/10 transition duration-300">
+                    <div class="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center text-primary-600 text-2xl mb-6 group-hover:rotate-12 transition">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Sensei AI Writer</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Writer's block is the enemy. Ask Sensei to "Draft a Black Friday announcement" and get high-converting copy and layouts instantly.
+                    </p>
+                </div>
+
+                <div class="group p-8 rounded-3xl bg-white border border-slate-100 hover:border-primary-200 shadow-lg hover:shadow-2xl hover:shadow-primary-500/10 transition duration-300">
+                    <div class="w-14 h-14 bg-brand-50 rounded-2xl flex items-center justify-center text-brand-600 text-2xl mb-6 group-hover:rotate-12 transition">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Interactive AMP Widgets</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Embed shopping carts, Calendly bookings, polls, and gamified quizzes. Eliminate the "Click Here" friction entirely.
+                    </p>
+                </div>
+
+                <div class="group p-8 rounded-3xl bg-white border border-slate-100 hover:border-primary-200 shadow-lg hover:shadow-2xl hover:shadow-primary-500/10 transition duration-300">
+                    <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center text-purple-600 text-2xl mb-6 group-hover:rotate-12 transition">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Visual Journey Dojo</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Build complex automation flows with a drag-and-drop canvas. Trigger emails based on behavior, clicks, or API events.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-900 text-white rounded-t-[3rem] lg:rounded-t-[5rem]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-heading text-3xl md:text-5xl font-bold mb-6">Why switch to Maildojo?</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-red-500/20 text-red-400 flex items-center justify-center mt-1 flex-shrink-0">
+                                <i class="fas fa-times"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Standard Email Tools</h4>
+                                <p class="text-slate-400">Low engagement. Redirects kill your funnel. The "Spray and Pray" method.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="h-px bg-slate-800 w-full"></div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-primary-500/20 text-brand-400 flex items-center justify-center mt-1 flex-shrink-0">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">The Maildojo Way</h4>
+                                <p class="text-slate-300">Action happens <em>inside</em> the email. <span class="text-brand-400 font-bold">3x higher conversion rate.</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <a href="#" class="inline-block border border-slate-700 hover:bg-slate-800 text-white px-8 py-3 rounded-full font-semibold transition">
+                            Compare vs. Mailchimp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-8 rounded-3xl border border-slate-700 relative">
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-br from-primary-500 to-brand-500 rounded-full blur-2xl opacity-50"></div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-900 p-6 rounded-2xl">
+                            <p class="text-slate-400 text-sm mb-2">Form Fills</p>
+                            <p class="text-3xl font-bold text-white">400%</p>
+                            <p class="text-brand-400 text-xs mt-1"><i class="fas fa-arrow-up"></i> Increase</p>
+                        </div>
+                        <div class="bg-slate-900 p-6 rounded-2xl">
+                            <p class="text-slate-400 text-sm mb-2">Setup Time</p>
+                            <p class="text-3xl font-bold text-white">10m</p>
+                            <p class="text-brand-400 text-xs mt-1"><i class="fas fa-check"></i> with AI</p>
+                        </div>
+                        <div class="bg-primary-600 p-6 rounded-2xl col-span-2 flex items-center justify-between">
+                            <div>
+                                <p class="text-primary-100 text-sm">Revenue Uplift</p>
+                                <p class="text-4xl font-bold text-white">5.2X</p>
+                            </div>
+                            <i class="fas fa-trophy text-5xl text-primary-400 opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
+            <h2 class="font-heading text-4xl md:text-6xl font-bold text-slate-900 mb-6">
+                Ready to earn your black belt?
+            </h2>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto">
+                Join the fastest-growing email platform. 14-day free trial. Unlimited interactive emails.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#" class="bg-primary-600 hover:bg-primary-900 text-white px-10 py-5 rounded-full font-bold text-xl shadow-2xl shadow-primary-500/40 transition transform hover:-translate-y-1">
+                    Start My Free Trial
+                </a>
+                <a href="#" class="bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 px-10 py-5 rounded-full font-bold text-xl transition">
+                    Book a Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-50 border-t border-slate-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
+                <div class="col-span-2 lg:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-6 h-6 bg-primary-600 rounded text-white flex items-center justify-center font-bold text-sm">M</div>
+                        <span class="font-heading font-bold text-xl text-slate-900">maildojo</span>
+                    </div>
+                    <p class="text-slate-500 text-sm max-w-xs mb-6">
+                        The all-in-one email marketing dojo. Train your campaigns to work harder with AMP and AI.
+                    </p>
+                    <div class="flex gap-4 text-slate-400">
+                        <a href="#" class="hover:text-primary-600 transition"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="hover:text-primary-600 transition"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="hover:text-primary-600 transition"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-4">Platform</h4>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#" class="hover:text-primary-600">AMP for Email</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Sensei AI</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Integrations</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Deliverability</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-4">Learn</h4>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#" class="hover:text-primary-600">The Dojo Blog</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Email Guides</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Success Stories</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Developers</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-slate-900 mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-slate-600">
+                        <li><a href="#" class="hover:text-primary-600">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Contact Sensei</a></li>
+                        <li><a href="#" class="hover:text-primary-600">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">&copy; Design by Jasaun Knight</p>
+                <div class="flex gap-6 text-sm text-slate-500">
+                    <a href="#" class="hover:text-primary-600">Terms</a>
+                    <a href="#" class="hover:text-primary-600">Privacy</a>
+                    <a href="#" class="hover:text-primary-600">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
